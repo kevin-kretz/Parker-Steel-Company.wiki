@@ -1,4 +1,4 @@
-# Parker Steel Company - Metal Cutting
+# Parker Steel Company - Metal Cutting Software
 
 ## Purpose
 The purpose of this code is as follows:
